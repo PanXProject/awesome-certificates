@@ -138,6 +138,8 @@ Report it <a href="https://github.com/PanXProject/awesome-certificates/issues/ne
 | <a href="https://www.deeplearning.ai/short-courses/prompt-engineering-for-vision-models/" target="_blank" rel="noopener noreferrer">Prompt Engineering for Vision Models</a> | DeepLearning.AI & Comet | Beginner | 1.5 | 🏅 |
 | <a href="https://www.life-global.org/course/423-ai-for-business-professionals" target="_blank" rel="noopener noreferrer">AI for Business Professionals</a> | HP / Life Global | Beginner | 0.5 | 🏆 |
 | <a href="https://www.life-global.org/course/391-ai-for-beginners" target="_blank" rel="noopener noreferrer">AI for Beginners</a> | HP / Life Global | Beginner | 0.5 | 🏆 |
+| <a href="https://academy.claude.com/courses/claude-101" target="_blank" rel="noopener noreferrer">Claude 101 </a> | Anthropic / Claude Academy | Beginner | 2.5 | 🏅 |
+| <a href="https://academy.claude.com/courses/claude-code-101" target="_blank" rel="noopener noreferrer">Claude Code 101 </a> | Anthropic / Claude Academy | Beginner | 1.5 | 🏅 |
 
 <a href="https://github.com/PanXProject/awesome-certificates?tab=readme-ov-file#contents" target="_blank" rel="noopener noreferrer">⬆️</a>
 
