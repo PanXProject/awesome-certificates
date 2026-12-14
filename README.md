@@ -254,6 +254,8 @@ Report it <a href="https://github.com/PanXProject/awesome-certificates/issues/ne
 | <a href="https://www.msicertified.com/project-management/project-management-essentials-certified/" target="_blank" rel="noopener noreferrer">Project Management Essentials</a> | Management and Strategy Institute | Beginner | 0.75 | 🏅 |
 | <a href="https://www.disasterready.org/free-certificate-project-management" target="_blank" rel="noopener noreferrer">Project Management Essentials</a> | Disaster Ready | Beginner | 5 | 🏅 |
 | <a href="https://www.life-global.org/course/380-agile-project-management" target="_blank" rel="noopener noreferrer">Agile Project Management</a> | HP / Life Global | Beginner | 0.5 | 🏆 |
+| <a href="https://p3express.com/courses/project-management-principles/" target="_blank" rel="noopener noreferrer">Project Management Principles: How to Make Decisions in a Project</a> | pmclub | Beginner | 1.5 | 🏆 |
+| <a href="https://p3express.com/courses/agile-vs-waterfall/" target="_blank" rel="noopener noreferrer">Agile vs Waterfall: How to Choose the Right Approach for Your Project</a> | pmclub | Beginner | 1.5 | 🏆 |
 
 <a href="https://github.com/PanXProject/awesome-certificates?tab=readme-ov-file#contents" target="_blank" rel="noopener noreferrer">⬆️</a>
 
