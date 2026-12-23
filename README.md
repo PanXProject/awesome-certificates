@@ -139,6 +139,7 @@ Report it <a href="https://github.com/PanXProject/awesome-certificates/issues/ne
 | <a href="https://www.life-global.org/course/423-ai-for-business-professionals" target="_blank" rel="noopener noreferrer">AI for Business Professionals</a> | HP / Life Global | Beginner | 0.5 | 🏆 |
 | <a href="https://www.life-global.org/course/391-ai-for-beginners" target="_blank" rel="noopener noreferrer">AI for Beginners</a> | HP / Life Global | Beginner | 0.5 | 🏆 |
 | <a href="https://www.ncirl.ie/Study/AI-and-Ethics-Free-Short-Course" target="_blank" rel="noopener noreferrer">AI and Ethics</a> | National College of Ireland | Beginner | 4 | 🏆 |
+| <a href="https://currentuniversity.com/ai-academy/ai-foundations" target="_blank" rel="noopener noreferrer">AI Foundations</a> | Current AI Academy (Current University) | Beginner | 1 | 🏆 |
 
 <a href="https://github.com/PanXProject/awesome-certificates?tab=readme-ov-file#contents" target="_blank" rel="noopener noreferrer">⬆️</a>
 
