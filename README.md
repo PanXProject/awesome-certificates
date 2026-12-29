@@ -585,5 +585,6 @@ Report it <a href="https://github.com/PanXProject/awesome-certificates/issues/ne
 - <a href="https://github.com/prakhar1989/awesome-courses" target="_blank" rel="noopener noreferrer">Awesome Courses</a> - This list is an attempt to bring to light those awesome CS courses which make their high-quality material i.e. assignments, lectures, notes, readings & examinations available online for free.
 - <a href="https://github.com/learn-anything/books" target="_blank" rel="noopener noreferrer">Books</a> - Learn Anything is collecting all material with focus on Computer Science but you'll find other topics ranging from neuro science to philosophy. 
 - <a href="https://github.com/karlhorky/learn-to-program" target="_blank" rel="noopener noreferrer">Learn to Program</a> - This list aims to be a curated set of high quality educational resources with focus on foundations of web developement.
+- <a href="https://github.com/mamun-abdu/student-perks-anywhere" target="_blank" rel="noopener noreferrer">Student Perks Anywhere</a> - Free tools, courses and fellowships open to students outside the US, with the eligibility rules for each.
 
 ---
