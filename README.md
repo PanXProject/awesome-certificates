@@ -101,6 +101,7 @@ Report it <a href="https://github.com/PanXProject/awesome-certificates/issues/ne
 - [Design](#design)
   - [Illustrator](#illustrator)
   - [Photoshop](#photoshop)
+  - [UI/UX Design](#uiux-design)
 - [DevOps](#devops)
 - [Electrical Engineering](#electrical-engineering)
 - [Front-End](#front-end)
@@ -371,6 +372,14 @@ Report it <a href="https://github.com/PanXProject/awesome-certificates/issues/ne
 
 <a href="https://github.com/PanXProject/awesome-certificates?tab=readme-ov-file#contents" target="_blank" rel="noopener noreferrer">⬆️</a>
 
+### UI/UX Design
+
+| Course Name | Course Provider | Level | Hour(s) | Reward |
+| :------------- |:-------------|:-------------|:-------------:|:-----:|
+| <a href="https://edufrontier.tech/course/uiux-2" target="_blank" rel="noopener noreferrer">Advanced UX Research & Design</a> | Edu Frontier | Intermediate | 15 | 🏆 |
+
+<a href="https://github.com/PanXProject/awesome-certificates?tab=readme-ov-file#contents" target="_blank" rel="noopener noreferrer">⬆️</a>
+
 ## DevOps
 
 | Course Name | Course Provider | Level | Hour(s) | Reward |
@@ -403,6 +412,7 @@ Report it <a href="https://github.com/PanXProject/awesome-certificates/issues/ne
 | <a href="https://www.hackerrank.com/skills-verification/angular_basic" target="_blank" rel="noopener noreferrer">Angular</a> | HackerRank | Beginner | 1 |🏆|
 | <a href="https://www.hackerrank.com/skills-verification/react_basic" target="_blank" rel="noopener noreferrer">React</a> | HackerRank | Beginner | 1.5 |🏆|
 | <a href="https://www.hackerrank.com/skills-verification/nodejs_intermediate" target="_blank" rel="noopener noreferrer">Node.js</a> | HackerRank | Intermediate | 1 |🏆|
+| <a href="https://edufrontier.tech/course/fe-1" target="_blank" rel="noopener noreferrer">Frontend Web Development</a> | Edu Frontier | Beginner | 50 | 🏆 |
 
 <a href="https://github.com/PanXProject/awesome-certificates?tab=readme-ov-file#contents" target="_blank" rel="noopener noreferrer">⬆️</a>
 
@@ -526,6 +536,7 @@ Report it <a href="https://github.com/PanXProject/awesome-certificates/issues/ne
 | <a href="https://www.kaggle.com/learn/python" target="_blank" rel="noopener noreferrer">Python</a>                                        | Kaggle          | Beginner      | 5     | 🏆     |
 | <a href="https://www.kaggle.com/learn/pandas" target="_blank" rel="noopener noreferrer">Pandas</a>                                      | Kaggle          | Beginner      | 4     | 🏆     |
 | <a href="https://www.kaggle.com/learn/intro-to-programming" target="_blank" rel="noopener noreferrer">Intro to Programming</a>           | Kaggle          | Beginner      | 5     | 🏆     |
+| <a href="https://edufrontier.tech/course/py-1" target="_blank" rel="noopener noreferrer">Python Programming Complete</a> | Edu Frontier | Beginner | 35 | 🏆 |
 
 <a href="https://github.com/PanXProject/awesome-certificates?tab=readme-ov-file#contents" target="_blank" rel="noopener noreferrer">⬆️</a>
 
